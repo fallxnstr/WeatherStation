@@ -1,3 +1,5 @@
+![Animated WeatherStation banner](./weatherstation-banner.gif)
+
 ﻿# WeatherStation
 
 ## A CLI Weather Forecast app built entirely in Rust. 
